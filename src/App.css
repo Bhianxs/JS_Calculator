@@ -1,0 +1,63 @@
+h1 {
+  color: rgb(135, 115, 115);
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: bolder;
+  font-size: 40px;
+}
+
+#main {
+  background-color: rgb(81, 81, 81);
+  width: fit-content;
+  border: 10px solid rgb(51, 56, 67);
+  border-radius: 2%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-left: 88px;
+  box-shadow: 15px 15px 30px rgba(0, 0, 0, 0.8);
+  padding: 1px 0.3px;
+}
+
+#container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); 
+  justify-items: center; 
+  align-items: center;  
+}
+
+input {
+  width: 97%;
+  height: 55px;
+  margin: auto;
+  background-color: rgb(148, 163, 174);
+}
+
+.operator {
+  background-color: rgb(237, 170, 46);
+  color: white;
+}
+
+button {
+  cursor: pointer;
+  width: 65px;
+  height: 65px;
+  background-color: rgb(248, 241, 233);
+  font-size: 25px;
+  border-radius: 6%;
+}
+
+#clear {
+  grid-column: span 2;
+  width: 130px;
+}
+
+#equals {
+  grid-row: span 2;
+  height: 130px;
+}
+
+#zero {
+  grid-column: span 2;
+  width: 130px;
+}
